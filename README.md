@@ -1,5 +1,3 @@
-# Script de génération avec Ollama CLI
-
 ## Description
 
 Ce script Python permet de sélectionner une image via l'explorateur de fichier, de saisir un prompt dans la console, puis d'appeler le modèle **qwen2.5vl:3b** via la CLI Ollama pour générer une réponse basée sur l'image et le prompt.
